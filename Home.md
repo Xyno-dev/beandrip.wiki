@@ -4,6 +4,6 @@ Here you'll find detailed instructions (with images) on how to install and use B
 
 [Installation](https://github.com/Xyno-dev/beandrip/wiki/Installation)
 
-Web Interface (WIP)
+[Web Interface](https://github.com/Xyno-dev/beandrip/wiki/Web-Interface)
 
 Beans and the Beanscript Library (WIP)
